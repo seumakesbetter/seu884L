@@ -1,0 +1,30 @@
+GIF seç|Choose GIF|GIF wählen|Elegir GIF|Choisir un GIF
+GIF okunamadı|Invalid GIF|Ungültiges GIF|GIF inválido|GIF invalide
+GIF sınırı aşıldı|GIF exceeds limits|GIF zu groß|GIF demasiado grande|GIF trop volumineux
+Dosya açılamadı|Cannot open file|Dateifehler|Error al abrir|Ouverture impossible
+USB aktarılıyor…|Transferring…|Übertragung…|Transfiriendo…|Transfert…
+Tek KB884L bağla|Connect one KB884L|Ein KB884L anschließen|Conecta un KB884L|Connecter un KB884L
+LCD hazır değil|LCD not ready|LCD nicht bereit|LCD no disponible|LCD indisponible
+USB aktarım hatası|USB transfer failed|USB-Fehler|Error USB|Échec USB
+Yüklendi|Uploaded|Übertragen|Enviado|Transféré
+Sığdır|Fit|Einpassen|Ajustar|Adapter
+Doldur|Fill|Füllen|Rellenar|Remplir
+Esnet|Stretch|Strecken|Estirar|Étirer
+İlk kare|First frame|Erstes Bild|Inicio|Début
+Son kare|Last frame|Letztes Bild|Final|Fin
+Duraklat|Pause|Pause|Pausar|Pause
+Yükleme mevcut GIF’i değiştirir. USB kablosunu çıkarmayın.|Replaces the current GIF. Keep USB connected.|Ersetzt das aktuelle GIF. USB nicht trennen.|Sustituye el GIF actual. No desconectes el USB.|Remplace le GIF actuel. Garde le câble USB branché.
+Klavyeye yükle|Upload to keyboard|Übertragen|Enviar al teclado|Envoyer au clavier
+Klavyedeki GIF değişecek. Eski GIF geri okunamaz. USB kablosunu çıkarmayın. Devam edilsin mi?|Replace the keyboard GIF? The old GIF cannot be retrieved. Keep USB connected.|GIF ersetzen? Keine Wiederherstellung möglich. USB angeschlossen lassen.|¿Reemplazar el GIF? No se puede recuperar. Mantén el USB conectado.|Remplacer le GIF ? Récupération impossible. Garde le câble USB branché.
+Katmanlar|Layers|Ebenen|Capas|Calques
+Kapalı|Off|Aus|Apagado|Désactivé
+Ana efekt|Base effect|Grundeffekt|Efecto base|Effet de base
+Üst katman|Overlay|Obere Ebene|Capa superior|Superposition
+Katman gücü|Opacity|Deckkraft|Intensidad|Opacité
+Oyunlar, bayrak ve aynı efekt hariç tüm modlarda geçerlidir.|All modes except games, flag and duplicate effects.|Alle Modi außer Spielen, Flagge und gleichem Effekt.|Todos los modos salvo juegos, bandera y efectos iguales.|Tous les modes sauf jeux, drapeau et effet identique.
+Bilgisayara kur|Install on PC|Installieren|Instalar|Installer
+Uygulama LocalAppData klasörüne kopyalansın ve Başlat menüsüne kısayol eklensin mi?|Copy the app to LocalAppData and add a Start menu shortcut?|App in LocalAppData kopieren und im Startmenü verknüpfen?|¿Copiar en LocalAppData y crear un acceso en Inicio?|Copier dans LocalAppData et créer un raccourci dans le menu Démarrer ?
+Kurulu seu884L.exe değiştirilsin mi?|Replace installed seu884L.exe?|Installierte seu884L.exe ersetzen?|¿Reemplazar seu884L.exe?|Remplacer seu884L.exe ?
+Dosya hazır. Kısayol oluşturulamadı.|Copied. Shortcut creation failed.|Kopiert. Verknüpfung fehlgeschlagen.|Copiado. Falló el acceso directo.|Copié. Échec du raccourci.
+Kurulum tamam. Tepsiden çıkıp Başlat menüsünden aç.|Installed. Exit from the tray and launch from Start.|Installiert. Im Infobereich beenden und über Start öffnen.|Instalado. Sal de la bandeja y abre desde Inicio.|Installé. Quitte depuis la zone de notification et lance via Démarrer.
+Kurulum başarısız. Taşınabilir sürüm kullanılabilir.|Install failed. Portable mode is available.|Installation fehlgeschlagen. Portabler Modus verfügbar.|Falló la instalación. Usa el modo portátil.|Installation impossible. Mode portable disponible.

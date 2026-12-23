@@ -1,0 +1,45 @@
+EKRAN HARİTASI    /    ANA MONİTÖR|SCREEN MAP    /    MAIN DISPLAY|FARBKARTE    /    HAUPTBILDSCHIRM|MAPA    /    PANTALLA PRINCIPAL|CARTE    /    ÉCRAN PRINCIPAL
+Birincil ekran   •   Görüntü kaydedilmez|Main display   •   No images saved|Hauptbildschirm   •   Keine Bildspeicherung|Pantalla principal   •   No se guardan imágenes|Écran principal   •   Aucune image enregistrée
+Ekran okunamıyor. Pencereli modu dene.|No screen signal. Try windowed mode.|Kein Bild. Versuche den Fenstermodus.|Sin imagen. Prueba el modo ventana.|Écran inaccessible. Essaie le mode fenêtré.
+AY YILDIZ    /    DALGALANMA|CRESCENT AND STAR    /    WAVE|HALBMOND UND STERN    /    WELLE|LUNA Y ESTRELLA    /    ONDAS|CROISSANT ET ÉTOILE    /    ONDULATION
+Tuşlarda desen 6 sıraya uyarlanır.|The pattern spans 6 rows of keys.|Das Muster erstreckt sich über 6 Tastenreihen.|El diseño se adapta a 6 filas de teclas.|Le motif s’adapte aux 6 rangées de touches.
+RGB SPEKTRUMU     /     OTOMATİK RENK|RGB SPECTRUM     /     AUTO COLOR|RGB-SPEKTRUM     /     FARBAUTOMATIK|ESPECTRO RGB     /     COLOR AUTOMÁTICO|SPECTRE RVB     /     COULEUR AUTO
+Hız ayarıyla renk akışını değiştir.|Adjust speed to change the color flow.|Regle das Tempo der Farbwechsel.|Ajusta la velocidad del cambio de color.|Règle la vitesse de défilement des couleurs.
+Paletine dönmek için RGB düğmesini kapat.|Turn off RGB to restore your palette.|Schalte RGB aus, um zur Farbpalette zurückzukehren.|Desactiva RGB para volver a tu paleta.|Désactive RGB pour retrouver ta palette.
+YILAN     /     65 TUŞ|SNAKE     /     65 KEYS|SCHLANGE     /     65 TASTEN|SERPIENTE     /     65 TECLAS|SERPENT     /     65 TOUCHES
+IŞIK ROTASI     /     65 TUŞ|LIGHT TRAIL     /     65 KEYS|LICHTSPUR     /     65 TASTEN|RUTA DE LUZ     /     65 TECLAS|PISTE DE LUMIÈRE     /     65 TOUCHES
+ puan| pts| Pkt.| pts| pts
+ hücre| cells| Felder| celdas| cases
+. bölüm| / 3| / 3| / 3| / 3
+Kazandın|You win|Gewonnen|Ganaste|Gagné
+Oyun bitti|Game over|Spiel vorbei|Fin del juego|Partie finie
+Duraklatıldı|Paused|Pausiert|En pausa|En pause
+Okla başla|Press an arrow|Pfeiltaste|Pulsa una flecha|Touche fléchée
+Devam|Playing|Im Spiel|En juego|En cours
+ can| lives| Leben| vidas| vies
+Kırmızı yemi topla. Kenara ve gövdene çarpma.|Eat red dots. Avoid the edges and your tail.|Friss rote Punkte. Meide Rand und Schwanz.|Come puntos rojos. Evita los bordes y tu cola.|Mange les points rouges. Évite les bords et ta queue.
+Sarı sensin. Turkuaz kalkanı al ve noktaları topla.|You’re yellow. Grab the cyan shield and collect dots.|Du bist gelb. Hol den türkisen Schild und die Punkte.|Eres amarillo. Recoge el escudo turquesa y los puntos.|Tu es en jaune. Prends le bouclier cyan et les points.
+Oklar  •  Hareket        Boşluk  •  Duraklat        R  •  Yenile|Arrows  •  Move        Space  •  Pause        R  •  Restart|Pfeile  •  Bewegen     Leertaste  •  Pause     R  •  Neustart|Flechas  •  Mover     Espacio  •  Pausa     R  •  Reiniciar|Flèches  •  Bouger     Espace  •  Pause     R  •  Rejouer
+Alev|Flame|Flamme|Llama|Flamme
+Yıldırım|Lightning|Blitz|Relámpago|Éclair
+Yağmur|Rain|Regen|Lluvia|Pluie
+Dalga|Wave|Welle|Onda|Vague
+Aurora|Aurora|Polarlicht|Aurora|Aurore
+Yıldızlar|Starlight|Sternenlicht|Estrellas|Étoiles
+Geçiş|Gradient|Farbverlauf|Degradado|Dégradé
+Sabit|Solid|Einfarbig|Fijo|Fixe
+Ekran senkronu|Screen sync|Bildschirm|Sincronía|Synchro écran
+Müzik|Music|Musik|Música|Musique
+Tuş izi|Key trail|Tastenspur|Estela de tecla|Trace de touche
+Yılan|Snake|Schlange|Serpiente|Serpent
+Türk bayrağı|Turkish flag|Türkei-Flagge|Bandera turca|Drapeau turc
+Işık Rotası|Light Trail|Lichtspur|Ruta de luz|Piste de lumière
+Nefes|Breathing|Atmen|Respiración|Respiration
+Halkalar|Ripples|Ringe|Anillos|Anneaux
+Kuyruklu yıldız|Comet|Komet|Cometa|Comète
+Okyanus|Ocean|Ozean|Océano|Océan
+Kod yağmuru|Code rain|Coderegen|Lluvia de bits|Pluie de code
+Tarayıcı|Scanner|Scanner|Escáner|Scanner
+Prizma|Prism|Prisma|Prisma|Prisme
+RGB dalgası|RGB wave|RGB-Welle|Onda RGB|Vague RGB
+Renk döngüsü|Color cycle|Farbzyklus|Ciclo de color|Cycle chroma

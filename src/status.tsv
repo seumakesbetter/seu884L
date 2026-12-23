@@ -1,0 +1,55 @@
+Önizleme|Preview|Vorschau|Vista previa|Aperçu
+KB884L aranıyor…|Searching for KB884L…|KB884L wird gesucht…|Buscando KB884L…|Recherche du KB884L…
+FF13 bulunamadı. USB kablosunu kontrol et.|FF13 not found. Check the USB cable.|FF13 nicht gefunden. USB-Kabel prüfen.|No se encontró FF13. Revisa el cable USB.|FF13 introuvable. Vérifiez le câble USB.
+Erişim yok. Diğer RGB uygulamalarını kapat.|Access denied. Close other RGB apps.|Zugriff verweigert. Andere RGB-Apps schließen.|Acceso denegado. Cierra las otras apps RGB.|Accès refusé. Fermez les autres applis RGB.
+USB yazma hatası|USB write error|USB-Schreibfehler|Error de escritura USB|Erreur d’écriture USB
+Onay okunamadı|No readable reply|Antwort nicht lesbar|Respuesta ilegible|Réponse illisible
+Klavye komutu reddetti|Keyboard rejected the command|Tastatur hat den Befehl abgelehnt|El teclado rechazó el comando|Le clavier a refusé la commande
+Klavye meşgul kaldı|Keyboard still busy|Tastatur noch belegt|El teclado sigue ocupado|Clavier toujours occupé
+Canlı test  ·  10 saniye|Live test  ·  10 seconds|Live-Test  ·  10 Sekunden|Prueba en vivo  ·  10 segundos|Test en direct  ·  10 secondes
+Test tamamlandı|Test complete|Test abgeschlossen|Prueba finalizada|Test terminé
+Gönderim durduruldu|Output stopped|Übertragung gestoppt|Envío detenido|Envoi arrêté
+SES SEVİYESİ|AUDIO LEVEL|AUDIOPEGEL|NIVEL DE AUDIO|NIVEAU SONORE
+EFEKT AYARLARI|EFFECT SETTINGS|EFFEKTOPTIONEN|AJUSTES DE EFECTO|RÉGLAGES D’EFFET
+Tepki|Response|Reaktion|Respuesta|Réactivité
+Sönüm|Decay|Abklingen|Caída|Déclin
+Hız|Speed|Tempo|Velocidad|Vitesse
+Süre|Duration|Dauer|Duración|Durée
+Yayılım|Spread|Streuung|Difusión|Diffusion
+Kazanç|Gain|Pegel|Ganancia|Gain
+Yoğunluk|Intensity|Intensität|Intensidad|Intensité
+Parlaklık|Brightness|Helligkeit|Brillo|Luminosité
+Yeni oyun|New game|Neues Spiel|Nueva partida|Rejouer
+Dalga yönü|Wave direction|Wellenrichtung|Dirección|Sens de l’onde
+Aynalı|Mirrored|Gespiegelt|En espejo|Miroir
+Doğal|Natural|Natürlich|Natural|Naturel
+Ters yön|Reverse|Rückwärts|Inverso|Inversé
+Normal yön|Forward|Vorwärts|Normal|Normal
+USB  /  Hızlı|USB  /  Fast|USB  /  Schnell|USB  /  Rápido|USB  /  Rapide
+USB  /  Klasik|USB  /  Classic|USB  /  Klassisch|USB  /  Clásico|USB  /  Classique
+Ayarlar kaydedilemedi|Could not save settings|Einstellungen nicht gespeichert|No se guardaron los ajustes|Échec de l’enregistrement des réglages
+Sürekli mod açık|Continuous mode on|Dauerbetrieb aktiv|Modo continuo activo|Mode continu activé
+. raporda hata| · Report error| · Paketfehler| · Error de envío| · Erreur d’envoi
+ FPS  ·  USB| FPS  ·  USB| FPS  ·  USB| FPS  ·  USB| FPS  ·  USB
+Yerel profil|Local profile|Lokales Profil|Perfil local|Profil local
+ ms  ·  USB aktarımı| ms  ·  USB transfer| ms  ·  USB-Übertragung| ms  ·  Transferencia USB| ms  ·  Transfert USB
+Ekran renkleri  •  Yerel|Screen colors  •  Local|Bildschirmfarben  •  Lokal|Colores de pantalla  •  Local|Couleurs d’écran  •  Local
+Sistem sesi|System audio|Systemton|Audio del sistema|Son du système
+Son efekt korunur|Last effect retained|Letzter Effekt bleibt aktiv|Se mantiene el último efecto|Dernier effet conservé
+Önizleme ve test|Preview and test|Vorschau und Test|Vista previa y prueba|Aperçu et test
+Tepsiye indir|Minimize to tray|In die Ablage|A la bandeja|Réduire
+Testi durdur|Stop test|Test stoppen|Parar prueba|Arrêter le test
+10 sn test|10 s test|10-Sek.-Test|Prueba de 10 s|Test de 10 s
+Sürekli modu kapat|Stop continuous mode|Dauerbetrieb beenden|Parar modo continuo|Arrêter le mode continu
+Sürekli uygula|Apply continuously|Dauerbetrieb starten|Activar modo continuo|Activer le mode continu
+Gönderim başlatılamadı.|Could not start output.|Übertragung konnte nicht gestartet werden.|No se pudo iniciar el envío.|Impossible de lancer l’envoi.
+seu884L  ·  Aç|seu884L  ·  Open|seu884L  ·  Öffnen|seu884L  ·  Abrir|seu884L  ·  Ouvrir
+Sürekli modu durdur|Stop continuous mode|Dauerbetrieb beenden|Detener modo continuo|Arrêter le mode continu
+Çıkış|Exit|Beenden|Salir|Quitter
+Test için önce sürekli modu kapat.|Turn off continuous mode before testing.|Vor dem Test den Dauerbetrieb beenden.|Desactiva el modo continuo antes de la prueba.|Désactivez le mode continu avant le test.
+USB hızını değiştirmek için gönderimi durdur.|Stop output before changing the USB speed.|Vor dem Ändern der USB-Geschwindigkeit die Übertragung stoppen.|Detén el envío antes de cambiar la velocidad USB.|Arrêtez l’envoi avant de modifier la vitesse USB.
+Windows oturumu açıldığında seu884L sistem tepsisinde çalışsın mı? Geçerli profil varsa kayıtlı aydınlatma da devam eder. Bu ayarı aynı düğmeyle kapatabilirsin.|Start seu884L in the system tray when you sign in to Windows? A valid profile will restore your saved lighting. Use this switch to turn it off.|seu884L bei der Windows-Anmeldung im Infobereich starten? Ein gültiges Profil stellt die Beleuchtung wieder her. Dieser Schalter deaktiviert den Autostart wieder.|¿Iniciar seu884L en la bandeja del sistema al entrar en Windows? Si hay un perfil válido, se restaurará la iluminación guardada. Puedes desactivarlo con este mismo botón.|Lancer seu884L dans la zone de notification à l’ouverture de session Windows ? Un profil valide rétablira l’éclairage enregistré. Utilisez ce même bouton pour désactiver cette option.
+seu884L  •  Otomatik başlatma|seu884L  •  Automatic startup|seu884L  •  Autostart|seu884L  •  Inicio automático|seu884L  •  Démarrage automatique
+Başlangıç ayarı değiştirilemedi. Dosya yolunu kontrol et.|Could not change the startup setting. Check the file path.|Autostart konnte nicht geändert werden. Dateipfad prüfen.|No se pudo cambiar el ajuste de inicio. Revisa la ruta del archivo.|Impossible de modifier le démarrage. Vérifiez le chemin du fichier.
+seu884L   •   Açmak için tıkla|seu884L   •   Click to open|seu884L   •   Zum Öffnen klicken|seu884L   •   Clic para abrir|seu884L   •   Cliquez pour ouvrir
+Otomatik yeniden bağlanma|Automatic reconnection|Automatische Wiederverbindung|Reconexión automática|Reconnexion automatique

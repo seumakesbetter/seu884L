@@ -1,0 +1,16 @@
+*.exe
+*.zip
+*.obj
+*.o
+*.a
+*.s
+*.def
+*.tmp
+__pycache__/
+*.pyc
+src/mock
+src/sync_test
+src/lcd_test
+src/check
+src/channel_test
+src/visual
